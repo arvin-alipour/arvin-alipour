@@ -9,4 +9,6 @@
 - C++
 - C
 - HTML & CSS
-- Network+
+- Computer Networking
+- PyTorch
+- ژ--
