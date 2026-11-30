@@ -11,4 +11,3 @@
 - HTML & CSS
 - Computer Networking
 - PyTorch
-- ژ--
