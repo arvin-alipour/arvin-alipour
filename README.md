@@ -11,5 +11,5 @@
 - HTML & CSS
 - Computer Networking
 - PyTorch
--machine learning
--deep learning
+- Machine Learning
+- Deep Learning
