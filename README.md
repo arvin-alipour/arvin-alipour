@@ -11,4 +11,5 @@
 - HTML & CSS
 - Computer Networking
 - PyTorch
-<!-- Local Git test -->
+-machine learning
+-deep learning
