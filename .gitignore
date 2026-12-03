@@ -1,0 +1,16 @@
+
+# Dataset files
+archive.zip
+blood_cell_dataset/
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
